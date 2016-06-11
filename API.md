@@ -1,9 +1,11 @@
 登陆服务器：login.jr.moefantasy.com
+
 | 描述   |      API      |
 |----------|:-------------:|
 | 获取cookie | /index/passportLogin/USERNAME/PASSWORD |
 
 游戏服务器：
+
 服务器名|   url 
 ----------|:-------------
 [战舰少女R] CBT          |   "http://zj.alpha.jr.moefantasy.com/",
@@ -28,6 +30,7 @@
 
 
 游戏服务器对应API：
+
 | 描述   |      API      |
 |----------|:-------------:|
 | 用户登录 | /index/login/UID |
