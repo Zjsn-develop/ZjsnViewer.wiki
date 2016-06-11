@@ -4,8 +4,8 @@
 | 获取cookie | /index/passportLogin/USERNAME/PASSWORD |
 
 游戏服务器：
-| 服务器名|   url |
-|----------|:-------------:|
+服务器名|   url 
+----------|:-------------
 [战舰少女R] CBT          |   "http://zj.alpha.jr.moefantasy.com/",
 [战舰少女R] 胡德         |                 "http://s2.jr.moefantasy.com/",
 [战舰少女R] 萨拉托加     |       "http://s3.jr.moefantasy.com/",
@@ -26,6 +26,7 @@
 [战舰少女R] 阿拉斯加     |   "http://s105.jr.moefantasy.com/",
 [战舰少女R] 皇家方舟     |   "http://s106.jr.moefantasy.com/"
 
+
 游戏服务器对应API：
 | 描述   |      API      |
 |----------|:-------------:|
@@ -33,4 +34,4 @@
 | 获得初始化信息 | /api/initGame/ |
 | 获取用户信息 | /active/getUserData |
 | 获取奖励 | /task/getAward/AwardID |
-| 获取战斗奖励 | /pve/getWarResult/舰队ID/ 
+| 获取战斗奖励 | /pve/getWarResult/舰队ID/ |
