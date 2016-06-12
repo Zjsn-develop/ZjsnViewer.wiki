@@ -1,9 +1,12 @@
 登陆服务器：login.jr.moefantasy.com
+
 | 描述   |      API      |
 |----------|:-------------:|
 | 获取cookie | /index/passportLogin/USERNAME/PASSWORD |
+
 ------
 游戏服务器：
+
 服务器名|   url 
 ----------|:-------------
 [战舰少女R] CBT          |   zj.alpha.jr.moefantasy.com
@@ -24,8 +27,10 @@
 [战舰少女R] 大青花鱼     |   s104.jr.moefantasy.com
 [战舰少女R] 阿拉斯加     |   s105.jr.moefantasy.com
 [战舰少女R] 皇家方舟     |   s106.jr.moefantasy.com
+
 ------
 游戏服务器对应API：
+
 | 描述   |      API      |
 |----------|:-------------:|
 | 用户登录 | /index/login/UID |
@@ -41,8 +46,10 @@
 | 获取开发的装备 |  dock/getEquipment/开发槽位/ |
 | 获取开发的舰娘 |  dock/getEquipment/建造槽位/ |
 | 修复单独舰娘 | /boat/repair/舰娘UID/修理槽位/ |
+
 ------
 战斗流程
+
 | 描述   |      API      |
 |----------|:-------------:|
 | 舰队补给 | /boat/supplyBoats/[舰队ID]/ |
