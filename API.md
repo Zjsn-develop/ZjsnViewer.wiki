@@ -37,7 +37,7 @@
 | 获得初始化信息 | /api/initGame/ |
 | 获取用户信息 | /active/getUserData |
 | 获取奖励 | /task/getAward/AwardID |
-| 获取战斗奖励 | /pve/getWarResult/舰队ID/ |
+| [获取战斗奖励](https://github.com/Zjsn-develop/ZjsnViewer/wiki/pve-getWarResult) | /pve/getWarResult/舰队ID/ |
 | 远征 | /explore/start/舰队ID/远征区域ID/ |
 | 开发装备 | /dock/buildEquipment/开发槽位/油/弹/钢/铝/ |
 | 大型建造~(槽位可以是负数, 无限槽位可能性) | /dock/buildBoat/建造槽位/油/弹/钢/铝/ |
