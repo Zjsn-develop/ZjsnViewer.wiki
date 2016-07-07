@@ -23,8 +23,8 @@ Content-Length: 20869
 
 ```
 Response body
-```
-```
+
+```JSON
 {
     "repairDockVo": [
         {
